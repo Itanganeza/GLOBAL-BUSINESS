@@ -1,0 +1,19 @@
+{
+  "id": "./",
+  "name": "AI GLOBAL BUSINESS",
+  "short_name": "Global Business",
+  "description": "Manage your business, products, orders and customers worldwide.",
+  "lang": "en",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f3f6fc",
+  "theme_color": "#0645c5",
+  "categories": ["business", "productivity", "shopping"],
+  "icons": [
+    {"src":"icons/icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
+    {"src":"icons/icon-512.png","sizes":"512x512","type":"image/png","purpose":"any"},
+    {"src":"icons/icon-512-maskable.png","sizes":"512x512","type":"image/png","purpose":"maskable"}
+  ]
+}

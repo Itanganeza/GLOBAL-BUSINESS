@@ -1,0 +1,26 @@
+AI GLOBAL BUSINESS — GOOGLE PLAY ANDROID BUILD STATUS
+
+Project source: AI_GLOBAL_BUSINESS_ANDROID_PWA_PREP
+Website domain currently intended: global-busines.netlify.app
+Android application id (proposed): com.aiglobalbusiness.app
+
+WHAT IS INCLUDED
+- Supabase-connected web app (Dashboard + Marketplace)
+- PWA manifest, service worker, and app icons
+- This Android packaging handoff note
+
+IMPORTANT: THIS ZIP IS NOT AN AAB OR APK.
+The current build environment has Java and Node.js, but does not have Android SDK, Gradle, or Bubblewrap installed. An Android App Bundle cannot be compiled here without the Android build toolchain.
+
+REMAINING RELEASE REQUIREMENTS
+1. Confirm the live Netlify site serves index.html, manifest.webmanifest, sw.js, and icons from the same HTTPS origin.
+2. Generate a Trusted Web Activity Android project using Bubblewrap / Android SDK.
+3. Create and securely retain the app signing key. Never send the private keystore or passwords in chat.
+4. Build and sign the Android App Bundle (.aab).
+5. Publish the signing certificate SHA-256 fingerprint in /.well-known/assetlinks.json on the website.
+6. Upload the AAB in Google Play Console and complete the required store listing, app content, testing, and identity steps.
+
+SECURITY
+- No signing key or password is included.
+- No Supabase service-role/secret key is included. The web app uses its publishable key.
+- Do not upload this ZIP to Play Console as if it were an AAB.

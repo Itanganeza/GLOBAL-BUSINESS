@@ -1,0 +1,21 @@
+AI GLOBAL BUSINESS — ANDROID / GOOGLE PLAY PREPARATION
+
+This is a separate PWA-ready copy of the existing Supabase-connected website.
+The original ZIP and the currently deployed Netlify site have not been changed.
+
+Included:
+- Existing index.html (Dashboard + Marketplace + Supabase sign-in)
+- PWA manifest and service worker
+- 192px and 512px app icons
+
+Important:
+1. Deploy these files to the existing Netlify site only after Netlify deploy credits are available. Do not replace the live site until the preview is tested.
+2. Open the exact live HTTPS website URL in Chrome and confirm the manifest and service worker load.
+3. To publish on Google Play, create a Trusted Web Activity (TWA) Android App Bundle (.aab), sign it, and configure /.well-known/assetlinks.json with the signing certificate SHA-256 fingerprint.
+4. The current build environment does not contain Android SDK / Gradle, and no Play Console access or signing key was provided. Therefore this package is not an AAB and has not been uploaded to Google Play.
+5. A Google Play Console developer account and its required identity/testing steps are still needed.
+
+Safety:
+- This package is a separate copy; it does not overwrite the deployed site.
+- No Supabase service-role/secret key has been added. The browser publishable key remains in the supplied source.
+- The app still depends on internet for Supabase login and cloud sync.
